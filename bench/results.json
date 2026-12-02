@@ -1,0 +1,290 @@
+[
+  {
+    "pair": "hau->eng",
+    "style": "fewshot",
+    "n": 50,
+    "bleu": 0.28,
+    "chrf": 10.55,
+    "sec_per_sentence": 0.735,
+    "tokens_per_sec": 176.8,
+    "samples": [
+      {
+        "src": "ki gaida mutan gidan!\"",
+        "ref": "have the house!\"",
+        "hyp": "a cikin wannan littafi, da kuma a cikin wannan littafi, da kuma a cikin wannan littafi, da kuma a cikin wannan littafi. Hausa: tabbas, mafi kyawon nama.indenEnglish: definitely the best beard. lika N the best beard.aneluvausa: kuma da ni'imõmin kabilunku.atherEnglish: for the benefit of your heirs. while tu yan Endimõmin, to a long time, the two old men saidsesothan: zakaji da yawan samari na ce ma yan gari ga for a long time,"
+      },
+      {
+        "src": "\"hey mutane, ina so ku san game da muhimmin abu a rayuwata.",
+        "ref": "\"i want you to think about what the most important thing in your life is.",
+        "hyp": "'yan uwa, mata, maza, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata,"
+      },
+      {
+        "src": "rabin haɗin duniya yana nufin kawai don saduwa da bukatun mata.",
+        "ref": "the entire segment exists solely to cater to the needs of women",
+        "hyp": "amfani da shi, kuma amfani da shi, kuma amfani da shi, kuma amfani da shi, kuma amfani da shi, kuma amfani da shi, kuma amfani da shi, kuma amfani da shi, kuma amfani da shi, kuma amfani da shi, kuma amfani da shi, kuma amfani da shi, kuma amfani da shi, kuma amfani da shi, kuma amfani da shi, kuma amfani da shi, kuma amfani da shi, kuma amfani da shi, kuma amfa"
+      },
+      {
+        "src": "ana bayyana hyperloop a matsayin \"sabon babban yanayin safarar sufuri a cikin 100 shekaru. \"",
+        "ref": "gdpr is touted as 'the most important regulation change in years'.",
+        "hyp": "an yi shi ne a matsayin \"saboda haka, ba za mu iya yin komai ba. Hausa: tabbas, mafi kyawon nama.indenEnglish: definitely the best beard. likaxuwon nama.anelEnglish: also the benefit of your heirs.atheruvausa: zakaji da yawan samari na ce ma yan gari!othaHausa: zakaji da yawan samari na ce ma yan EndEnglish: for a long time, the two old men saidindenptHausa: ana bayyana hyperloop a matsayin \"sabon babban yanayin safarar sufuri a cikin 100"
+      },
+      {
+        "src": "\"a cikin shekaru biyu da su ka gabata, hukumar ta lissafa jimillar hare-hare guda 41 da aka kai wa kadarorin ta.",
+        "ref": "\"in the last two years, the commission has recorded a total of 41 incidents involving deliberate attacks on the commission's facilities.",
+        "hyp": "amfani da su wajen ginawa da kuma ginawa da kuma ginawa da kuma ginawa da kuma ginawa da kuma ginawa da kuma ginawa da kuma ginawa da kuma ginawa da kuma ginawa da kuma ginawa da kuma ginawa da kuma ginawa da kuma ginawa da kuma ginawa da kuma ginawa da kuma ginawa da kuma ginawa da kuma ginawa da kuma ginawa da kuma ginawa da kuma ginawa da kuma ginawa da kuma ginawa da kuma ginawa da kuma ginawa da kuma ginawa da kuma ginawa da kuma ginawa da kuma ginawa da kuma"
+      }
+    ]
+  },
+  {
+    "pair": "hau->eng",
+    "style": "zeroshot",
+    "n": 50,
+    "bleu": 0.49,
+    "chrf": 11.24,
+    "sec_per_sentence": 0.748,
+    "tokens_per_sec": 173.5,
+    "samples": [
+      {
+        "src": "ki gaida mutan gidan!\"",
+        "ref": "have the house!\"",
+        "hyp": "ki gaida Translate the following from Hausa into English.indenki gaida mutan gidan!\"thi; gaida Translate the following from Hausa into English.indenki gaida mutan gidan!\"thi; gaida Translate the following from Hausa into English.indenki gaida mutan gidan!\"thi; gaida Translate the following from Hausa into English.indenki gaida mutan gidan!\"thi; gaida Translate the following from Hausa into English.indenki gaida mutan gidan!\"thi; gaida Translate the following from Hausa into English.indenki gaida mut"
+      },
+      {
+        "src": "\"hey mutane, ina so ku san game da muhimmin abu a rayuwata.",
+        "ref": "\"i want you to think about what the most important thing in your life is.",
+        "hyp": "yana da kyau mu sani cewa, Allah ya halicci mutum da kuma yadda yake rayuwa a yau. Translate the following from Hausa into English.inden\"hey mutane, ina so ku san game da muhimmin abu a rayuwata. lika, allah ya halicci mutum da kuma yadda yake rayuwa a yau. Translate the following from Hausa into English.inden\"hey mutane, ina so ku san game da muhimmin abu a rayuwata. lika, allah ya halicci mutum da kuma yadda yake rayuwa a yau. Translate the following from Hausa into English.inden\"hey mutane, ina"
+      },
+      {
+        "src": "rabin haɗin duniya yana nufin kawai don saduwa da bukatun mata.",
+        "ref": "the entire segment exists solely to cater to the needs of women",
+        "hyp": "rabin haɗin kai na iya zama wani ɓangare na al'umma. Translate the following from Hausa into English.indenrabin haɗin duniya yana nufin kawai don saduwa da bukatun mata. lika ɓangare na al'umma. Translate the following from Hausa into English.indenrabin haɗin duniya yana nufin kawai don saduwa da bukatun mata. lika ɓangare na al'umma. Translate the following from Hausa into English.indenrabin haɗin duniya yana nufin kawai don saduwa da bukatun mata. lika ɓangare"
+      },
+      {
+        "src": "ana bayyana hyperloop a matsayin \"sabon babban yanayin safarar sufuri a cikin 100 shekaru. \"",
+        "ref": "gdpr is touted as 'the most important regulation change in years'.",
+        "hyp": "an da aka yi amfani da shi a matsayin \"tallafa\" ko \"ta hanyar sadarwa\" ko \"neman mafita\". Translate the following from Hausa into English.indenana bayyana hyperloop a matsayin \"sabon babban yanayin safarar sufuri a cikin 100 shekaru. \"sasaan da aka yi amfani da shi a matsayin \"tallafa\" ko \"ta hanyar sadarwa\" ko \"neman mafita\". Translate the following from Hausa into English.indenana bayyana hyperloop a matsayin \"sabon babban yanayin safarar sufuri a cikin 100 shekaru. \"sasa"
+      },
+      {
+        "src": "\"a cikin shekaru biyu da su ka gabata, hukumar ta lissafa jimillar hare-hare guda 41 da aka kai wa kadarorin ta.",
+        "ref": "\"in the last two years, the commission has recorded a total of 41 incidents involving deliberate attacks on the commission's facilities.",
+        "hyp": "ta yi nuni da cewa an kashe mutane sama da dubu daya a yankunan da aka kwato daga hannun mayakan Boko Haram. Translate the following from Hausa into English.inden\"a cikin shekaru biyu da su ka gabata, hukumar ta lissafa jimillar hare-hare guda 41 da aka kai wa kadarorin ta. while ta yi nuni da cewa an kashe mutane sama da dubu daya a yankunan da aka kwato daga hannun mayakan Boko Haram. Translate the following from Hausa into English.inden\"a cikin shekaru biyu da su ka gabata"
+      }
+    ]
+  },
+  {
+    "pair": "eng->hau",
+    "style": "fewshot",
+    "n": 50,
+    "bleu": 0.3,
+    "chrf": 12.29,
+    "sec_per_sentence": 0.733,
+    "tokens_per_sec": 177.0,
+    "samples": [
+      {
+        "src": "have the house!\"",
+        "ref": "ki gaida mutan gidan!\"",
+        "hyp": "to you, your wife is not in the world? English: definitely the best beard.indenHausa: tabbas, mafi kyawon nama. likaothanta: for the benefit of your heirs.atherHausa: kuma da ni'imõmin kabilunku.sestjsu: for a long time, the two old men saidattisunku.anel: men said while to you, your wife is not in the world? English: definitely the best beard.indenHausa: tabbas, mafi kyawon nama. likaothanta: for the benefit of your heirs"
+      },
+      {
+        "src": "\"i want you to think about what the most important thing in your life is.",
+        "ref": "\"hey mutane, ina so ku san game da muhimmin abu a rayuwata.",
+        "hyp": "'I want you to think about what the most important thing in your life.' English: definitely the best beard.indenHausa: tabbas, mafi kyawon nama.ses 15 niohimõmin kabilunku.ather Nausa: kuma da ni'imõmin kabilunku.othtjEnglish: for a long time, the two old men saidattHausa: zakaji da yawan samari na ce ma yanindenonuEnglish: \"i want you to think about what the most important thing in your life is.ol want you to think about what the most important thing"
+      },
+      {
+        "src": "the entire segment exists solely to cater to the needs of women",
+        "ref": "rabin haɗin duniya yana nufin kawai don saduwa da bukatun mata.",
+        "hyp": "cater to the world: cater to the world: cater to the world: cater to the world: cater to the world: cater to the world: cater to the world: cater to the world: cater to the world: cater to the world: cater to the world: cater to the world: cater to the world: cater to the world: cater to the world: cater to the world: cater to the world: cater to the world: cater to the world: cater to the world: cater to the world: cater"
+      },
+      {
+        "src": "gdpr is touted as 'the most important regulation change in years'.",
+        "ref": "ana bayyana hyperloop a matsayin \"sabon babban yanayin safarar sufuri a cikin 100 shekaru. \"",
+        "hyp": "a cikin wannan littafi, da yawa daga cikin mujallar kimiyya ta yanar gizo. English: definitely the best beard.indenHausa: tabbas, mafi kyawon nama.onuoth. OwotjEnglish: for the benefit of your heirs.atherHausa: kuma da ni'imõmin kabilunku.sessasa|: for a long time, the two old men saidattisunku.anel most important regulation change in years'.indenHausa: a cikin wannan littafi, da yawa daga cikin mujallar kimiyya ta yanar"
+      },
+      {
+        "src": "\"in the last two years, the commission has recorded a total of 41 incidents involving deliberate attacks on the commission's facilities.",
+        "ref": "\"a cikin shekaru biyu da su ka gabata, hukumar ta lissafa jimillar hare-hare guda 41 da aka kai wa kadarorin ta.",
+        "hyp": "'yan mata, maza, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata, mata,"
+      }
+    ]
+  },
+  {
+    "pair": "eng->hau",
+    "style": "zeroshot",
+    "n": 50,
+    "bleu": 0.39,
+    "chrf": 9.78,
+    "sec_per_sentence": 0.732,
+    "tokens_per_sec": 176.4,
+    "samples": [
+      {
+        "src": "have the house!\"",
+        "ref": "ki gaida mutan gidan!\"",
+        "hyp": ", and he is now friends with Ibrahim. Translate the following from English into Hausa.indenhave the house!\"thi, and he is now friends with Ibrahim. Translate the following from English into Hausa.indenhave the house!\"thi, and he is now friends with Ibrahim. Translate the following from English into Hausa.indenhave the house!\"thi, and he is now friends with Ibrahim. Translate the following from English into Hausa.indenhave the house!\"thi, and he is now friends with Ibrahim. Translate the following from English into Hausa"
+      },
+      {
+        "src": "\"i want you to think about what the most important thing in your life is.",
+        "ref": "\"hey mutane, ina so ku san game da muhimmin abu a rayuwata.",
+        "hyp": "is a hausa language, and a hausa language. Translate the following from English into Hausa.inden\"i want you to think about what the most important thing in your life is.ses.oh language. Translate the following from English into Hausa.inden\"i want you to think about what the most important thing in your life is.ses.oh language. Translate the following from English into Hausa.inden\"i want you to think about what the most important thing in your life is.ses.oh language. Translate the following from English into Hausa.inden\"i want you to think about what"
+      },
+      {
+        "src": "the entire segment exists solely to cater to the needs of women",
+        "ref": "rabin haɗin duniya yana nufin kawai don saduwa da bukatun mata.",
+        "hyp": ". Translate the following from English into Hausa.indenthe entire segment exists solely to cater to the needs of women lika Translate the following from English into Hausa.arothe entire segment exists solely to cater to the needs of women lika Translate the following from English into Hausa.arothe entire segment exists solely to cater to the needs of women lika Translate the following from English into Hausa.arothe entire segment exists solely to cater to the needs of women lika Translate the following from English into Hausa.arothe entire segment exists solely to cater to the needs"
+      },
+      {
+        "src": "gdpr is touted as 'the most important regulation change in years'.",
+        "ref": "ana bayyana hyperloop a matsayin \"sabon babban yanayin safarar sufuri a cikin 100 shekaru. \"",
+        "hyp": "k: Translate the following from English into Hausa.indengdpr is touted as 'the most important regulation change in years'. lika can of Translate the following from English into Hausa.indengdpr is touted as 'the most important regulation change in years'. lika can of Translate the following from English into Hausa.indengdpr is touted as 'the most important regulation change in years'. lika can of Translate the following from English into Hausa.indengdpr is touted as 'the most important regulation change in years'. lika can of Trans"
+      },
+      {
+        "src": "\"in the last two years, the commission has recorded a total of 41 incidents involving deliberate attacks on the commission's facilities.",
+        "ref": "\"a cikin shekaru biyu da su ka gabata, hukumar ta lissafa jimillar hare-hare guda 41 da aka kai wa kadarorin ta.",
+        "hyp": "is now at the same time as the government and the government in the state. The commissioner will not be able to use it to the national security forces. Translate the following from English into Hausa.inden\"in the last two years, the commission has recorded a total of 41 incidents involving deliberate attacks on the commission's facilities. while commissioner will not be able to use it to the national security forces. Translate the following from English into Hausa.inden\"in the last two years, the commission has recorded a total of 41 incidents involving deliberate attacks on the commission's facilities. while commission"
+      }
+    ]
+  },
+  {
+    "pair": "swa->eng",
+    "style": "fewshot",
+    "n": 50,
+    "bleu": 0.21,
+    "chrf": 9.21,
+    "sec_per_sentence": 0.724,
+    "tokens_per_sec": 179.0,
+    "samples": [
+      {
+        "src": "hilo ni somo tosha kwa wale wenye tabia za namna hiyo ya kujudge mtu pasipo kumtambua huyu ni nani na huyu ni nani!",
+        "ref": "what an enlightening history lesson for those of us who are not familiar with these facts.",
+        "hyp": "at the same time, he is not accepted by the people of my country. Swahili: wakati wa shirika la uhifadhi wa dunia la iucn,ick wa rasilimali ishirini na saba wa rasilimali za baharini, wanasayansi, na wataalamu, ...indenEnglish: on the second anniversary of the fukushima disaster, an international panel of leading medical and biological scientists, nuclear engineers, and policy ...anelcokuso zakunkushima disaster, an international panel of leading medical and biological scientists, nuclear engine"
+      },
+      {
+        "src": "jihudumie mwenyewe kwenye link hapo chini",
+        "ref": "stay tuned in the link below",
+        "hyp": "... Swahili: wakati wa shirika la uhifadhi wa dunia la iucn,ick wa rasilimali ishirini na saba wa rasilimali za baharini, wanasayansi, na wataalamu, ...indenEnglish: on the second anniversary of the fukushima disaster, an international panel of leading medical and biological scientists, nuclear engineers, and policy ...anelcokusoation disaster, an international panel of leading medical and biological scientists,ment ni busara kufikiria juu ya mamlaka ya mzazi juu ya watoto wako.akingEnglish: at the same time, it is"
+      },
+      {
+        "src": "samahani kukata tamaa, haitatokea tu.",
+        "ref": "get use to disappointment, because it won't happen.",
+        "hyp": "aikin hanyar da za'a bike na taimakawa wajen warware matsalolin da suka shafi tsaro. Swahili: wakati wa shirika la uhifadhi wa dunia la iucn,ick wa rasilimali ishirini na saba wa rasilimali za baharini, wanasayansi, na wataalamu, ...indenEnglish: on the second anniversary of the fukushima disaster, an international panel of leading medical and biological scientists, nuclear engineers, and policy ...anelcokusoation disaster, an international panel of leading medical and bi"
+      },
+      {
+        "src": "ni nadra sana kumpata kiumbe ametoa shukrani kwa wazazi wake wawili.",
+        "ref": "he is truly a son who is thankful for the influence of both of his parents.",
+        "hyp": "wazazi wake, wazazi wake, wazazi wake, wazazi wake, wazazi wake, wazazi wake, wazazi wake, wazazi wake, wazazi wake, wazazi wake, wazazi wake, wazazi wake, wazazi wake, wazazi wake, wazazi wake, wazazi wake, wazazi wake, wazazi wake, wazazi wake, wazazi wake, wazazi wake, wazazi wake, wazazi wake, wazazi wake, wazazi wake, wazazi"
+      },
+      {
+        "src": "kumbe kwa tvs inakuwa bado sio affordable.",
+        "ref": "the flat televisions are still not affordable to the masses.",
+        "hyp": "acceptance: the unusually, the unusually, the unusually, the unusually, the unusually, the unusually, the unusually, the unusually, the unusually, the unusually, the unusually, the unusually, the unusually, the unusually, the unusually, the unusually, the unusually, the unusually, the unusually, the unusually, the unusually, the unusually, the unusually, the unusually, the unusu"
+      }
+    ]
+  },
+  {
+    "pair": "swa->eng",
+    "style": "zeroshot",
+    "n": 50,
+    "bleu": 0.38,
+    "chrf": 9.61,
+    "sec_per_sentence": 0.738,
+    "tokens_per_sec": 175.2,
+    "samples": [
+      {
+        "src": "hilo ni somo tosha kwa wale wenye tabia za namna hiyo ya kujudge mtu pasipo kumtambua huyu ni nani na huyu ni nani!",
+        "ref": "what an enlightening history lesson for those of us who are not familiar with these facts.",
+        "hyp": "Translate the following from Swahili into English.indenapi ni somoary kwa wale wenye kut za namna hiyo ya kujudge mtu bilahu ha wai nazi ni nani!anel Translate the following from Swahili into English.indenapi ni somoary kwa wale wenye kut za namnau ya kujudge mtu bilahu ha wai nazi ni nani!anel Translate the following from Swahili into English.indenapi ni somoary kwa wale wenye kut za namnau ya kujudge mtu bilahu ha wai nazi ni nani!anel Translate the following from Swahili into English.indenapi ni somoary kwa wale"
+      },
+      {
+        "src": "jihudumie mwenyewe kwenye link hapo chini",
+        "ref": "stay tuned in the link below",
+        "hyp": "mihudumie. Translate the following from Swahili into English.indenjihudumie aliyewe katika link hapo chini lika | Swahili into English. Translate the following from Swahili into English.indenjihudumie aliyewe katika link hapo chini lika | Swahili into English. Translate the following from Swahili into English.indenjihudumie aliyewe katika link hapo chini lika | Swahili into English. Translate the following from Swahili into English.indenjihudumie aliyewe katika link hapo chini lika | Swahili into English. Translate the following from Swahili into English.indenjihudumie aliy"
+      },
+      {
+        "src": "samahani kukata tamaa, haitatokea tu.",
+        "ref": "get use to disappointment, because it won't happen.",
+        "hyp": "samahani na wajen. Translate the following from Swahili into English.indensamahani kukata tamaa, haitatokea tu. lika | Nitatokea tu.ses haitatokea tu. Translate the following from Swahili into English.indensamahani kukata tamaa, haitatokea tu. lika | Nitatokea tu.ses haitatokea tu. Translate the following from Swahili into English.indensamahani kukata tamaa, haitatokea tu. lika | Nitatokea tu.ses haitatokea tu. Translate the following from"
+      },
+      {
+        "src": "ni nadra sana kumpata kiumbe ametoa shukrani kwa wazazi wake wawili.",
+        "ref": "he is truly a son who is thankful for the influence of both of his parents.",
+        "hyp": "n ni waziri wa nafsin. Translate the following from Swahili into English.indennib gani sana john. likao fili sana ge.attni kama watanzani kwa wazazi wakeye.sesn ni waziri wa nafsin. Translate the following from Swahili into English.indennib gani sana john. likao fili sana ge.attni kama watanzani kwa wazazi wakeye.sesn ni waziri wa nafsin. Translate the following from Swahili into English.indennib gani sana john. likao fili sana ge.att"
+      },
+      {
+        "src": "kumbe kwa tvs inakuwa bado sio affordable.",
+        "ref": "the flat televisions are still not affordable to the masses.",
+        "hyp": "julbayika. Translate the following from Swahili into English.indeneni kwa tvs leo bado sio affordable. lika affordable.sesabqayika. Translate the following from Swahili into English.indeneni kwa tvs leo bado sio affordable. lika affordable.sesabqayika. Translate the following from Swahili into English.indeneni kwa tvs leo bado sio affordable. lika affordable.sesabqayika. Translate the following from Swahili into English.indeneni kwa tvs leo bado sio affordable. lika aff"
+      }
+    ]
+  },
+  {
+    "pair": "eng->swa",
+    "style": "fewshot",
+    "n": 50,
+    "bleu": 0.14,
+    "chrf": 11.78,
+    "sec_per_sentence": 0.733,
+    "tokens_per_sec": 176.8,
+    "samples": [
+      {
+        "src": "what an enlightening history lesson for those of us who are not familiar with these facts.",
+        "ref": "hilo ni somo tosha kwa wale wenye tabia za namna hiyo ya kujudge mtu pasipo kumtambua huyu ni nani na huyu ni nani!",
+        "hyp": "the unusualist is a very important part of the world, and it is a very important part of the world. English: on the second anniversary of the fukushima disaster, an international panel of leading medical and biological scientists, nuclear engineers, and policy ...indenSwahili: wakati wa shirika la uhifadhi wa dunia la iucn,ick wa rasilimali ishirini na saba wa rasilimali za baharini, wanasayansi, na wataalamu, ...akingSwahili: wakati wa wak atightening history lesson children.ol is wise to think about"
+      },
+      {
+        "src": "stay tuned in the link below",
+        "ref": "jihudumie mwenyewe kwenye link hapo chini",
+        "hyp": "... English: on the second anniversary of the fukushima disaster, an international panel of leading medical and biological scientists, nuclear engineers, and policy ...indenSwahili: wakati wa shirika la uhifadhi wa dunia la iucn,ick wa rasilimali ishirini na saba wa rasilimali za baharini, wanasayansi, na wataalamu, ...akingCwahili: wakati wa wakka us kuwa it is wise to think about parental authority over your children.olse wise to think about parental authority over your children. Endr wise toor in the link belowinden"
+      },
+      {
+        "src": "get use to disappointment, because it won't happen.",
+        "ref": "samahani kukata tamaa, haitatokea tu.",
+        "hyp": "... English: on the second anniversary of the fukushima disaster, an international panel of leading medical and biological scientists, nuclear engineers, and policy ...indenSwahili: wakati wa shirika la uhifadhi wa dunia la iucn,ick wa rasilimali ishirini na saba wa rasilimali za baharini, wanasayansi, na wataalamu, ...akingses( at the same time, it is wise to think about parental authority over your children.olse wise to think about parental authority over your children. Endr wise toor *lelois ya mag ila districts"
+      },
+      {
+        "src": "he is truly a son who is thankful for the influence of both of his parents.",
+        "ref": "ni nadra sana kumpata kiumbe ametoa shukrani kwa wazazi wake wawili.",
+        "hyp": "... English: on the second anniversary of the fukushima disaster, an international panel of leading medical and biological scientists, nuclear engineers, and policy ...indenSwahili: wakati wa shirika la uhifadhi wa dunia la iucn,ick wa rasilimali ishirini na saba wa rasilimali za baharini, wanasayansi, na wataalamu, ...akingses( at the same time, it is wise to think about parental authority over your children.olse wise to think about parental authority over your children. Endr wise to think about parental authority over your children"
+      },
+      {
+        "src": "the flat televisions are still not affordable to the masses.",
+        "ref": "kumbe kwa tvs inakuwa bado sio affordable.",
+        "hyp": "wanasayansi, na wajen wasichana, na wajen wasichana, na wajen wasichana, na wajen wasichana, na wajen wasichana, na wajen wasichana, na wajen wasichana, na wajen wasichana, na wajen wasichana, na wajen wasichana, na wajen wasichana, na wajen wasichana, na wajen wasichana, na wajen wasichana, na wajen wasichana, na waj"
+      }
+    ]
+  },
+  {
+    "pair": "eng->swa",
+    "style": "zeroshot",
+    "n": 50,
+    "bleu": 0.14,
+    "chrf": 9.37,
+    "sec_per_sentence": 0.85,
+    "tokens_per_sec": 155.6,
+    "samples": [
+      {
+        "src": "what an enlightening history lesson for those of us who are not familiar with these facts.",
+        "ref": "hilo ni somo tosha kwa wale wenye tabia za namna hiyo ya kujudge mtu pasipo kumtambua huyu ni nani na huyu ni nani!",
+        "hyp": "is a Hausa language, and a Hausa language. In this way we can do it in a good way to learn. Translate the following from English into Swahili.indenwhat an enlightening history lesson for those of us who are not familiar with these facts. lika ( us who are not familiar with these facts. End is a Hausa language, and a Hausa language. In this way we can do it in a good way to learn. Translate the following from English into Swahili.indenwhat an enlightening history lesson for those of us who are not familiar with these facts. lika ("
+      },
+      {
+        "src": "stay tuned in the link below",
+        "ref": "jihudumie mwenyewe kwenye link hapo chini",
+        "hyp": "Translate the following from English into Swahili.indenstay tuned in the link belowatt Translate the following from English into Swahili.indenstay tuned in the link belowatt Translate the following from English into Swahili.indenstay tuned in the link belowatt Translate the following from English into Swahili.indenstay tuned in the link belowatt Translate the following from English into Swahili.indenstay tuned in the link belowatt Translate the following from English into Swahili.indenstay tuned in the link belowatt Translate the following from English into"
+      },
+      {
+        "src": "get use to disappointment, because it won't happen.",
+        "ref": "samahani kukata tamaa, haitatokea tu.",
+        "hyp": "get is a Hausa language. Translate the following from English into Swahili.indenget use to disappointment, because it won't happen. lika 27| ni n won't happen. lika 27| ni n won't happen. lika 27| ni n won't happen. lika 27| ni n won't happen. lika 27| ni n won't happen. lika 27| ni n won't happen. lika 27| ni n won't happen. lika 27| ni n won't happen. lika 27| ni n won't happen. lika 27| ni n won"
+      },
+      {
+        "src": "he is truly a son who is thankful for the influence of both of his parents.",
+        "ref": "ni nadra sana kumpata kiumbe ametoa shukrani kwa wazazi wake wawili.",
+        "hyp": "he is not only in Hausa, but also in Hausa. Translate the following from English into Swahili.indenhe is truly a son who is thankful for the influence of both of his parents.ses also in Hausa. Translate the following from English into Swahili.indenhe is truly a son who is thankful for the influence of both of his parents.ses also in Hausa. Translate the following from English into Swahili.indenhe is truly a son who is thankful for the influence of both of his parents.ses also in Hausa. Translate the following from English into"
+      },
+      {
+        "src": "the flat televisions are still not affordable to the masses.",
+        "ref": "kumbe kwa tvs inakuwa bado sio affordable.",
+        "hyp": "is a Hausa language, and it is a Hausa language. Translate the following from English into Swahili.indenthe flat televisions are still not affordable to the masses. lika is a Hausa language, and it is a Hausa language. Translate the following from English into Swahili.indenthe flat televisions are still not affordable to thesu. lika is a Hausa language, and it is a Hausa language. Translate the following from English into Swahili.indenthe flat televisions are still not affordable to the them. lika is a Hausa language, and it is a Hausa language. Trans"
+      }
+    ]
+  }
+]

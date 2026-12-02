@@ -1,0 +1,138 @@
+[
+  {
+    "pair": "hau->eng",
+    "n": 50,
+    "bleu": 16.39,
+    "chrf": 38.24,
+    "sec_per_sentence": 0.421,
+    "samples": [
+      {
+        "src": "ki gaida mutan gidan!\"",
+        "ref": "have the house!\"",
+        "hyp": "say goodbye to the household!\""
+      },
+      {
+        "src": "\"hey mutane, ina so ku san game da muhimmin abu a rayuwata.",
+        "ref": "\"i want you to think about what the most important thing in your life is.",
+        "hyp": "\"Hey guys, I want you to know about the most important thing in my life."
+      },
+      {
+        "src": "rabin haɗin duniya yana nufin kawai don saduwa da bukatun mata.",
+        "ref": "the entire segment exists solely to cater to the needs of women",
+        "hyp": "half of the world's unity is meant only to meet the needs of women."
+      },
+      {
+        "src": "ana bayyana hyperloop a matsayin \"sabon babban yanayin safarar sufuri a cikin 100 shekaru. \"",
+        "ref": "gdpr is touted as 'the most important regulation change in years'.",
+        "hyp": "hyperloop is described as \"the newest major mode of transportation in 100 years\"."
+      },
+      {
+        "src": "\"a cikin shekaru biyu da su ka gabata, hukumar ta lissafa jimillar hare-hare guda 41 da aka kai wa kadarorin ta.",
+        "ref": "\"in the last two years, the commission has recorded a total of 41 incidents involving deliberate attacks on the commission's facilities.",
+        "hyp": "\"In the past two years, the agency has calculated a total of 41 attacks on its assets."
+      }
+    ]
+  },
+  {
+    "pair": "eng->hau",
+    "n": 50,
+    "bleu": 14.69,
+    "chrf": 36.38,
+    "sec_per_sentence": 0.399,
+    "samples": [
+      {
+        "src": "have the house!\"",
+        "ref": "ki gaida mutan gidan!\"",
+        "hyp": "Ka mallaki gidan!\""
+      },
+      {
+        "src": "\"i want you to think about what the most important thing in your life is.",
+        "ref": "\"hey mutane, ina so ku san game da muhimmin abu a rayuwata.",
+        "hyp": "\"Ina so ka yi tunani game da abin da ya fi muhimmanci a rayuwarka."
+      },
+      {
+        "src": "the entire segment exists solely to cater to the needs of women",
+        "ref": "rabin haɗin duniya yana nufin kawai don saduwa da bukatun mata.",
+        "hyp": "Dukkanin bangaren yana da amfani ne kawai don biyan bukatun mata"
+      },
+      {
+        "src": "gdpr is touted as 'the most important regulation change in years'.",
+        "ref": "ana bayyana hyperloop a matsayin \"sabon babban yanayin safarar sufuri a cikin 100 shekaru. \"",
+        "hyp": "Gdpr an nuna shi a matsayin \"mafi muhimmanci tsari canji a cikin shekaru\"."
+      },
+      {
+        "src": "\"in the last two years, the commission has recorded a total of 41 incidents involving deliberate attacks on the commission's facilities.",
+        "ref": "\"a cikin shekaru biyu da su ka gabata, hukumar ta lissafa jimillar hare-hare guda 41 da aka kai wa kadarorin ta.",
+        "hyp": "\"a cikin shekaru biyu da suka gabata, hukumar ta rubuta jimlar abubuwa 41 da suka shafi hare-hare da aka yi da gangan a kan wuraren hukumar."
+      }
+    ]
+  },
+  {
+    "pair": "swa->eng",
+    "n": 50,
+    "bleu": 21.56,
+    "chrf": 39.62,
+    "sec_per_sentence": 0.36,
+    "samples": [
+      {
+        "src": "hilo ni somo tosha kwa wale wenye tabia za namna hiyo ya kujudge mtu pasipo kumtambua huyu ni nani na huyu ni nani!",
+        "ref": "what an enlightening history lesson for those of us who are not familiar with these facts.",
+        "hyp": "What a lesson for those who have this attitude of judging someone without recognizing who they are and who they are!"
+      },
+      {
+        "src": "jihudumie mwenyewe kwenye link hapo chini",
+        "ref": "stay tuned in the link below",
+        "hyp": "Please serve yourself at the link below"
+      },
+      {
+        "src": "samahani kukata tamaa, haitatokea tu.",
+        "ref": "get use to disappointment, because it won't happen.",
+        "hyp": "Sorry to disappoint, it won't happen."
+      },
+      {
+        "src": "ni nadra sana kumpata kiumbe ametoa shukrani kwa wazazi wake wawili.",
+        "ref": "he is truly a son who is thankful for the influence of both of his parents.",
+        "hyp": "It is very rare to find a creature that has thanked both of its parents."
+      },
+      {
+        "src": "kumbe kwa tvs inakuwa bado sio affordable.",
+        "ref": "the flat televisions are still not affordable to the masses.",
+        "hyp": "But for TVs it's still not affordable."
+      }
+    ]
+  },
+  {
+    "pair": "eng->swa",
+    "n": 50,
+    "bleu": 12.56,
+    "chrf": 36.91,
+    "sec_per_sentence": 0.324,
+    "samples": [
+      {
+        "src": "what an enlightening history lesson for those of us who are not familiar with these facts.",
+        "ref": "hilo ni somo tosha kwa wale wenye tabia za namna hiyo ya kujudge mtu pasipo kumtambua huyu ni nani na huyu ni nani!",
+        "hyp": "Ni somo la historia lenye kuangaza kama nini kwa wale ambao hawajui ukweli huu."
+      },
+      {
+        "src": "stay tuned in the link below",
+        "ref": "jihudumie mwenyewe kwenye link hapo chini",
+        "hyp": "Endelea kusikiliza katika kiunga hapa chini"
+      },
+      {
+        "src": "get use to disappointment, because it won't happen.",
+        "ref": "samahani kukata tamaa, haitatokea tu.",
+        "hyp": "Kuzoea kukata tamaa, kwa sababu haitatokea."
+      },
+      {
+        "src": "he is truly a son who is thankful for the influence of both of his parents.",
+        "ref": "ni nadra sana kumpata kiumbe ametoa shukrani kwa wazazi wake wawili.",
+        "hyp": "Yeye ni mwana ambaye anashukuru kwa ushawishi wa wazazi wake wote wawili."
+      },
+      {
+        "src": "the flat televisions are still not affordable to the masses.",
+        "ref": "kumbe kwa tvs inakuwa bado sio affordable.",
+        "hyp": "televisheni flat bado si inapatikana kwa wingi."
+      }
+    ]
+  }
+]
