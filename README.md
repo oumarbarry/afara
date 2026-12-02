@@ -72,7 +72,7 @@ That is why the agent always shows both versions, and why better models for thes
 
 ## Limits
 
-- NLLB and InkubaLM are CC BY-NC 4.0: research prototype only.
+- The code is MIT (see LICENSE). The models are not: NLLB and InkubaLM are CC BY-NC 4.0, so this is a research prototype only.
 - Text only. Voice (dictation) is the next step.
 - No automatic language detection: the agent picks the code, or asks.
 - A line with inline code is translated in pieces around the code, which costs some grammar.
